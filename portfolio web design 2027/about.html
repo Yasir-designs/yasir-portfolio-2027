@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>About — Yasir Ali</title>
+  <meta name="description" content="Product & UX/UI designer with 4+ years of experience designing web and mobile products — from user flows to design systems developers can ship." />
+  <link rel="icon" href="assets/avatar.jpg" />
+  <script>document.documentElement.classList.add("js");</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#about">Skip to about</a>
+
+  <!-- Decorative top gradient (Figma: "Background gradient", 20% opacity) -->
+  <div class="bg-gradient" aria-hidden="true">
+    <span class="blob blob--sky"></span>
+    <span class="blob blob--violet"></span>
+    <span class="blob blob--lavender"></span>
+    <span class="blob blob--ice"></span>
+  </div>
+
+  <!-- Nav (Figma component: Nav). Sticky while scrolling. -->
+  <nav class="nav" aria-label="Main">
+    <ul class="nav__list">
+      <li><a class="nav__item" href="index.html">Projects</a></li>
+      <li><a class="nav__item is-active" href="about.html" aria-current="page">About</a></li>
+      <li><a class="nav__item" href="resume.html">Resume</a></li>
+      <li class="nav__li--linkedin"><a class="nav__item" href="https://www.linkedin.com/in/yasiruiux" target="_blank" rel="noopener">LinkedIn</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <!-- Header + Hero (Figma: Top → Header, Hero) -->
+    <header class="top">
+      <img class="avatar" data-reveal style="--reveal-i:0" src="assets/avatar.jpg" width="82" height="82" alt="Portrait of Yasir Ali" />
+
+      <div class="hero">
+        <div class="hero__intro">
+          <h1 class="hero__name" data-reveal style="--reveal-i:1">Yasir Ali</h1>
+          <p class="hero__bio" data-reveal style="--reveal-i:2">Product &amp; UX/UI designer with 4+ years of experience designing web and mobile products — from user flows to design systems developers can ship.</p>
+        </div>
+        <div class="hero__actions" data-reveal style="--reveal-i:3">
+          <a class="btn btn--primary" href="resume.html">
+            View my resume
+            <svg class="btn__icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path d="M4 4.5 8.5 9 4 13.5M9.5 4.5 14 9l-4.5 4.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="btn btn--secondary" href="mailto:yasir2001a@gmail.com">Email me</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="about" class="about" aria-label="About me">
+      <!-- Photos (Figma: About → Photos). Add more <figure class="carousel__slide"> to grow the carousel. -->
+      <div class="about__photos" data-reveal>
+        <div class="carousel" aria-roledescription="carousel" aria-label="Photos of Yasir">
+          <div class="carousel__track">
+            <figure class="carousel__slide is-active" data-caption="Add a short caption for this photo">
+              <img src="assets/about/photo-1.jpg" width="520" height="580" alt="Yasir Ali, portrait against a grey wall" />
+            </figure>
+            <figure class="carousel__slide" data-caption="Add a short caption for this photo">
+              <img src="assets/about/photo-2.jpg" width="520" height="580" alt="Yasir Ali, moody portrait against a teal backdrop" loading="lazy" />
+            </figure>
+            <figure class="carousel__slide" data-caption="Add a short caption for this photo">
+              <img src="assets/about/photo-3.jpg" width="520" height="580" alt="Yasir Ali seated in a chair, gesturing while speaking" loading="lazy" />
+            </figure>
+          </div>
+          <div class="carousel__dots" role="tablist" aria-label="Choose photo"></div>
+        </div>
+        <p class="about__caption" aria-live="polite">Add a short caption for this photo</p>
+      </div>
+
+      <!-- Story (Figma: About → Story) -->
+      <div class="about__story">
+        <div class="about__intro" data-reveal style="--reveal-i:1">
+          <h2 class="about__greeting">Hi, I’m Yasir.</h2>
+          <p class="about__lede">A product designer from Karachi who turns complex business requirements into simple, intuitive products.</p>
+        </div>
+        <div class="about__body" data-reveal style="--reveal-i:2">
+          <p>I started out in graphic design, creating marketing visuals and brand campaigns. It taught me how much visual consistency shapes whether people trust a product.</p>
+          <p>That curiosity pulled me into UI/UX. Over the past four years I’ve designed web and mobile interfaces, mapped user flows, and built interactive prototypes to test ideas before they’re built.</p>
+          <p>Today I’m a UI/UX &amp; Product Designer at Sunrays International, where I build and maintain our design system and work closely with developers so what ships matches what was designed.</p>
+          <p>Alongside work, I’m studying Data Science at DHA Suffa University — and exploring how data can make design decisions sharper.</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Footer (Figma: "Home with new footer style") —
+       looping video, greyscale, under a pastel hard-light overlay. -->
+  <footer class="site-footer site-footer--video">
+    <div class="footer-media" aria-hidden="true">
+      <video class="footer-media__video" src="assets/footer-loop.mp4" poster="assets/footer-loop-poster.jpg"
+             autoplay muted loop playsinline preload="metadata"></video>
+      <div class="footer-media__overlay">
+        <span class="footer-media__blob footer-media__blob--1"></span>
+        <span class="footer-media__blob footer-media__blob--2"></span>
+        <span class="footer-media__blob footer-media__blob--3"></span>
+        <span class="footer-media__blob footer-media__blob--4"></span>
+        <div class="footer-media__fade"></div>
+        <p class="footer-media__wordmark">Yasir Ali</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="footer">
+        <div class="footer__brand" data-reveal style="--reveal-i:0">
+          <div class="footer__brand-row">
+            <img class="footer__avatar" src="assets/avatar-footer.jpg" width="32" height="32" alt="" />
+            <p class="footer__name">Yasir Ali</p>
+          </div>
+          <p class="footer__tagline">Based in Karachi, Pakistan. Thanks for stopping by — feel free to reach out!</p>
+        </div>
+
+        <nav class="footer__col" data-reveal style="--reveal-i:1" aria-label="Site links">
+          <h2 class="footer__heading">Links</h2>
+          <ul class="footer__list">
+            <li><a href="index.html">Projects</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="resume.html">Resume</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col" data-reveal style="--reveal-i:2">
+          <h2 class="footer__heading">Contact</h2>
+          <ul class="footer__list">
+            <li><a href="mailto:yasir2001a@gmail.com">yasir2001a@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/yasiruiux" target="_blank" rel="noopener">LinkedIn</a></li>
+            <!-- TODO: add your real profile URLs -->
+            <li><a href="#" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.behance.net/yasiruiux" target="_blank" rel="noopener">Behance</a></li>
+            <li><a href="#" target="_blank" rel="noopener">Dribbble</a></li>
+            <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

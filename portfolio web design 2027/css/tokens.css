@@ -1,0 +1,102 @@
+/* ==========================================================
+   Design tokens — generated from the Figma "Portfolio" collection
+   (file: References · page: portfolio). Names match the Figma
+   variables' code syntax 1:1, so Figma Dev Mode and this file agree.
+   ========================================================== */
+
+:root {
+  /* ---------- Color / base ---------- */
+  --color-bg-page: #ffffff;
+  --color-surface-subtle: rgba(0, 0, 0, 0.05);
+  --color-surface-selected: #ffffff;
+  --color-surface-inverse: #0a0a0a;
+  --color-border-divider: rgba(0, 0, 0, 0.1);
+
+  /* ---------- Color / text ---------- */
+  --color-text-primary: #0a0a0a;
+  --color-text-secondary: #6b6b6b;
+  --color-text-inverse: #ffffff;
+  --color-text-accent: #9256d1;           /* soft orchid purple (was #4513EB) — 4.7:1 on white */
+
+  /* ---------- Color / gradient (decorative blobs) ---------- */
+  --color-gradient-sky: #cce5fc;
+  --color-gradient-ice: #c1e1f7;
+  --color-gradient-periwinkle: #acbafc;
+  --color-gradient-violet: #a294ff;
+  --color-gradient-lavender: #c4c0f9;
+  --color-gradient-orchid: #deade9;
+  --color-gradient-lilac: #edd6ff;
+
+  /* ---------- Spacing ---------- */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+  --space-4xl: 96px;
+
+  /* ---------- Layout ---------- */
+  --layout-page-margin: 100px;
+  --layout-grid-gutter: 32px;
+  --layout-content-width: 1240px;
+
+  /* ---------- Radius ---------- */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-avatar: 28px;
+  --radius-full: 999px;
+
+  /* ---------- Typography (Figma text styles "Portfolio/…") ---------- */
+  --font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Display — name / page title */
+  --text-display-size: 40px;
+  --text-display-line: 1.2;
+  --text-display-tracking: -0.02em;
+  /* Title XL — case study title */
+  --text-title-xl-size: 40px;
+  --text-title-xl-line: 48px;
+  --text-title-xl-tracking: -0.02em;
+  /* Heading L — project card titles, About intro */
+  --text-heading-l-size: 28px;
+  --text-heading-l-line: 1.3;
+  --text-heading-l-tracking: -0.01em;
+  /* Heading M — footer name */
+  --text-heading-m-size: 22px;
+  --text-heading-m-line: 1.3;
+  --text-heading-m-tracking: -0.01em;
+  /* Body L — bio, paragraphs, footer links */
+  --text-body-l-size: 16px;
+  --text-body-l-line: 1.5;
+  /* Body M — card eyebrow, secondary text */
+  --text-body-m-size: 14px;
+  --text-body-m-line: 1.5;
+  /* Label / Label Strong — nav, buttons, column headings */
+  --text-label-size: 14px;
+  --text-label-line: 20px;
+  /* Overline — chapter labels */
+  --text-overline-size: 14px;
+  --text-overline-line: 1.2;
+  /* Caption */
+  --text-caption-size: 13px;
+  --text-caption-line: 18px;
+  /* Wordmark — footer */
+  --text-wordmark-size: 364px;
+  --text-wordmark-line: 1.21;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  /* ---------- Motion ---------- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);      /* soft deceleration — default */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);   /* symmetric, for colour/bg fades */
+  --duration-fast: 0.3s;                           /* hover colour / background */
+  --duration-base: 0.5s;                           /* hover movement */
+  --duration-slow: 0.9s;                           /* section reveal */
+  --reveal-distance: 28px;
+  --reveal-stagger: 0.12s;
+}
